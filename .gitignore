@@ -1,0 +1,32 @@
+# --- Licensed market data (Databento): never commit ---
+data/
+*.parquet
+*.dbn
+*.dbn.zst
+*.zst
+*.pkl
+*.pickle
+*.feather
+*.h5
+*.csv.gz
+
+# --- Secrets ---
+.env
+.env.*
+*.key
+*credentials*.json
+*secret*
+
+# --- Notebook and Python artifacts ---
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Colab and OS clutter ---
+sample_data/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
