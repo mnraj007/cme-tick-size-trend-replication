@@ -1,0 +1,10 @@
+{
+  "run_id": "run_OOS_20261205T082335Z",
+  "mode": "OOS",
+  "cutoff": "2026-11-30",
+  "stage": "completed",
+  "prereg_ok": true,
+  "design_dSR": -0.20547004180475562,
+  "verdict": "FALSIFIED (this sample)",
+  "seconds": 111.0
+}

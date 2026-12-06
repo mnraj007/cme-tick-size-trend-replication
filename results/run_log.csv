@@ -1,0 +1,3 @@
+run_id,mode,utc,prereg_ok,unit_tests,random_walk,design_dSR,verdict,seconds
+run_DESIGN_20261204T170856Z,DESIGN,2026-12-04T17:10:06.822116+00:00,False,PASS,PASS,-0.2055,,94.3
+run_OOS_20261205T082335Z,OOS,2026-12-05T08:25:23.724357+00:00,True,PASS,PASS,-0.2055,FALSIFIED (this sample),111.0

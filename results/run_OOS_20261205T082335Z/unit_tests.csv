@@ -1,0 +1,10 @@
+test,result,detail
+1 constant price,PASS,"σ ≤ 1e-10 on every day; F, N*, H, trades, roll and net PnL all exactly 0"
+2 linear trend,PASS,"up: F = +20 from session 300, gross $196,671,153; down: F = -20 from session 300, gross $196,942,159"
+3 append (no look-ahead),PASS,"6 instruments, t = 640: σ, τ, F, N* (≤ t), H (≤ t+1), monthly τ and membership unchanged; 1m back-adjustment: past ΔP identical, past levels shifted by a constant -2.00"
+4 one-day jump,PASS,"jump 4.66 pts: PnL_d − PnL_d(no jump) = $44,167.01 = H_(d-1) 189.5623 × jump × 50; H first moves at close d+1"
+5 synthetic roll,PASS,G = +0.50 removed; adjusted closes flat at 100.50; roll-session PnL = $-129.60 = −2·21.6·3
+6 tick value and cost,PASS,"tick values ES $12.5, NQ $5, CL $10, GC $10, ZN $15.625, 6E $6.25 (6E $12.5 pre-2016); round trips ES $43.20, NQ $28.20, CL $38.20, GC $38.20, ZN $34.57, 6E $43.20"
+7 roll flags (fixture),PASS,"fixture with an intra-RTH switch, a weekend flip-back (2 rolls charged, no net change) and a DST change: flags match; windows disjoint; no bar in two sessions"
+7 roll flags (real files),PASS,"real is_roll_day equals the sessions with an id change, for all six; RTH windows disjoint"
+8 6E tick and τ lag,PASS,"6E Ψ = 0.0001 on 8 Jan 2016 and 0.00005 on 11 Jan 2016; month-m buckets = top 3 of month m−1, unaffected by month-m τ"

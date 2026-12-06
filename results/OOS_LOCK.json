@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "run_id": "run_OOS_20261205T082335Z",
+  "utc": "2026-12-05T08:25:23.697531+00:00",
+  "prereg_sha256": "04a2418f49099369661864f614455f17f6f0dec0460159bb61cfd1f5be1493df",
+  "verdict": "FALSIFIED (this sample)"
+}

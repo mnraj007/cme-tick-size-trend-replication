@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "(a) pooled gross portfolio SR within \u00b10.05": {
+      "pass": true,
+      "detail": "pooled SR = -0.0096 (MC s.e. 0.0128)"
+    },
+    "(b) share of draws with gross \u0394SR > 0 in [44%, 56%]": {
+      "pass": true,
+      "detail": "share = 0.516 (MC s.e. 0.016)"
+    },
+    "(c) mean(gross SR \u2212 net SR) within 10% of mean(annual cost \u00f7 annual net PnL vol)": {
+      "pass": true,
+      "detail": "drag = 0.1040, cost ratio = 0.1040, relative gap = 0.00%"
+    }
+  },
+  "info": {
+    "sig_design_median": {
+      "ES": 12.542317305374727,
+      "NQ": 32.960491035519645,
+      "CL": 1.1889173470742325,
+      "GC": 12.274823815435381,
+      "ZN": 0.3609018841504438,
+      "6E": 0.006283828428415798
+    },
+    "mean_of_draw_gross_sr": -0.030345641611930107,
+    "mean_net_sr": -0.13438916956057761,
+    "share_net_dsr_pos": 0.489,
+    "mean_gross_dsr": 0.01033567966843727,
+    "mean_net_dsr": -0.028315982840027214,
+    "draft_rule_c_gap": 0.03034131390223005,
+    "draft_rule_c_band": 0.010404785565834757,
+    "n_sessions": 1649
+  }
+}

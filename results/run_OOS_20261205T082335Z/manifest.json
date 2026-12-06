@@ -1,0 +1,190 @@
+{
+  "run_id": "run_OOS_20261205T082335Z",
+  "mode": "OOS",
+  "cutoff": "2026-11-30",
+  "prereg_file": "/content/drive/MyDrive/Trading_2026/prereg/lane2_preregistration_v1_frozen.md",
+  "prereg_sha256_expected": "04a2418f49099369661864f614455f17f6f0dec0460159bb61cfd1f5be1493df",
+  "prereg_sha256_found": "04a2418f49099369661864f614455f17f6f0dec0460159bb61cfd1f5be1493df",
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3"
+  },
+  "params": {
+    "RUN_OOS": true,
+    "BASE_DIR": "/content/drive/MyDrive/Trading_2026",
+    "DATA_DIR": "/content/drive/MyDrive/Trading_2026/data",
+    "OUT_ROOT": "/content/drive/MyDrive/Trading_2026/results/lane2",
+    "PREREG_FILE": "/content/drive/MyDrive/Trading_2026/prereg/lane2_preregistration_v1_frozen.md",
+    "PREREG_SHA256": "04a2418f49099369661864f614455f17f6f0dec0460159bb61cfd1f5be1493df",
+    "SYMS": [
+      "ES",
+      "NQ",
+      "CL",
+      "GC",
+      "ZN",
+      "6E"
+    ],
+    "MULT": {
+      "ES": 50.0,
+      "NQ": 20.0,
+      "CL": 1000.0,
+      "GC": 100.0,
+      "ZN": 1000.0,
+      "6E": 125000.0
+    },
+    "TICK": {
+      "ES": 0.25,
+      "NQ": 0.25,
+      "CL": 0.01,
+      "GC": 0.1,
+      "ZN": 0.015625,
+      "6E": 5e-05
+    },
+    "TICK_6E_OLD": 0.0001,
+    "TICK_6E_SWITCH": "2016-01-11",
+    "MICRO_TICK_VALUE": {
+      "ES": 1.25,
+      "NQ": 0.5,
+      "CL": 1.0,
+      "GC": 1.0,
+      "6E": 1.25
+    },
+    "MICRO_COMMISSION_SIDE": 0.91,
+    "ZN_COMMISSION_SIDE": 1.66,
+    "COST_SIDE": {
+      "ES": 21.6,
+      "NQ": 14.1,
+      "CL": 19.1,
+      "GC": 19.1,
+      "6E": 21.6,
+      "ZN": 17.285
+    },
+    "RTH": {
+      "ES": [
+        "09:30",
+        "15:59"
+      ],
+      "NQ": [
+        "09:30",
+        "15:59"
+      ],
+      "CL": [
+        "09:00",
+        "14:29"
+      ],
+      "GC": [
+        "08:20",
+        "13:29"
+      ],
+      "ZN": [
+        "08:20",
+        "14:59"
+      ],
+      "6E": [
+        "08:20",
+        "14:59"
+      ]
+    },
+    "W_ASSET": {
+      "ES": 0.1,
+      "NQ": 0.1,
+      "ZN": 0.2,
+      "CL": 0.2,
+      "GC": 0.2,
+      "6E": 0.2
+    },
+    "W_EQUAL": {
+      "ES": 0.16666666666666666,
+      "NQ": 0.16666666666666666,
+      "CL": 0.16666666666666666,
+      "GC": 0.16666666666666666,
+      "ZN": 0.16666666666666666,
+      "6E": 0.16666666666666666
+    },
+    "H2_L": [
+      "ZN",
+      "CL",
+      "GC"
+    ],
+    "H2_S": [
+      "ES",
+      "NQ",
+      "6E"
+    ],
+    "SPEEDS": [
+      [
+        4,
+        16,
+        7.5
+      ],
+      [
+        16,
+        64,
+        3.75
+      ],
+      [
+        64,
+        256,
+        1.87
+      ]
+    ],
+    "SPEED_NAMES": [
+      "fast",
+      "medium",
+      "slow"
+    ],
+    "FDM": 1.15,
+    "IDM": 1.6,
+    "NOTIONAL": 1000000.0,
+    "TARGET_VOL": 0.2,
+    "FCAP": 20.0,
+    "BUFFER_FRAC": 0.1,
+    "WARMUP": 300,
+    "VOL_SPAN": 35,
+    "VOL_MINP": 10,
+    "VOL_ABS_MIN": 1e-10,
+    "FLOOR_Q": 0.05,
+    "FLOOR_WIN": 500,
+    "FLOOR_MINP": 100,
+    "DESIGN": [
+      "2011-08-01",
+      "2017-12-31"
+    ],
+    "OOS": [
+      "2018-01-01",
+      "2026-11-30"
+    ],
+    "POST_PAPER": [
+      "2026-01-01",
+      "2026-11-30"
+    ],
+    "SEED_BOOT": 20261202,
+    "SEED_RW": 20261203,
+    "SEED_SHUFFLE": 20261204,
+    "BOOT_DRAWS": 10000,
+    "BOOT_BLOCK": 20,
+    "BOOT_CHUNK": 1000,
+    "RW_DRAWS": 1000,
+    "SHUFFLE_DRAWS": 1000,
+    "RW_POOLED_SR_MAX": 0.05,
+    "RW_SHARE_LO": 0.44,
+    "RW_SHARE_HI": 0.56,
+    "RW_COST_TOL": 0.1,
+    "SUPPORT_P": 0.05,
+    "FALSIFY_UPPER": 0.5,
+    "G_FLAG_SIGMA": 5.0,
+    "MODE": "OOS",
+    "PREREG_FOUND": "04a2418f49099369661864f614455f17f6f0dec0460159bb61cfd1f5be1493df",
+    "PREREG_OK": true,
+    "RUN_ID": "run_OOS_20261205T082335Z",
+    "STATUS": {
+      "run_id": "run_OOS_20261205T082335Z",
+      "mode": "OOS",
+      "cutoff": "2026-11-30",
+      "stage": "setup",
+      "prereg_ok": true
+    }
+  }
+}
